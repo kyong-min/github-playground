@@ -1,2 +1,7 @@
 # github-playground
-Sandbox for practicing GitHub workflows (issues, PRs, reviews)
+
+A sandbox repository for practicing GitHub workflows:
+
+- Opening and closing issues
+- Branching and pull requests
+- Merging and co-authored commits
